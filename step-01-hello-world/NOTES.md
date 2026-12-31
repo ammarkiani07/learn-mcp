@@ -24,7 +24,7 @@ Run these from inside `step-01-hello-world/`:
 ```bash
 npm install          # install dependencies (first time)
 npm run dev          # local Worker (cf dev), default http://localhost:5173/mcp
-npm run typecheck    # cf workers types && tsc (via vp check)
+npm run typecheck    # cf workers types && tsc (type-check only, no emit)
 npm run check        # format, lint and type checks
 npm test             # Vitest in the Workers runtime (@cloudflare/vitest-plugin)
 npm run deploy       # build and deploy to Cloudflare with cf deploy
